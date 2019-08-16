@@ -2,6 +2,7 @@
 
 ## Clone Resistance ElectrumX
 
+```
 sudo apt-get install python3-setuptools python3-multidict python3.6 python3.6-dev libleveldb-dev
 
 git clone https://github.com/ResistancePlatform/electrumx
@@ -9,6 +10,7 @@ cd electrumx
 vi setup.py
     install_requires=['plyvel', 'pylru', 'aiohttp >= 1', 'x11_hash', 'uvloop', 'scrypt'],
 sudo python3.6 setup.py install
+```
 
 ## Setup ElectrumX
 
